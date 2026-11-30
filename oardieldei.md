@@ -41,4 +41,4 @@ The application includes an About page, a product catalog, and a shopping cart.
 - **Deployment:** [Toys shop](https://artinabiullin.github.io/team-store/)
 - **Repository:** [ArtiNabiullin/team-store](https://github.com/ArtiNabiullin/team-store)
 - **Project Board:** [Team Store — GitHub Projects](https://github.com/users/ArtiNabiullin/projects/2/views/1)
-- **Interview:** To be added
+- **Interview:** [Long boring video](https://youtu.be/v-M-Xy-m3QQ)
